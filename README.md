@@ -33,7 +33,7 @@ The system consists of two independent microservices:
 **1. Clone the repository:**
 ```bash
 git clone <repository-url>
-cd prueba-tecnica-backend
+cd Liverpool-backend
 ```
 
 **2. Start the Customer Service (Terminal 1):**
