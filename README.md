@@ -39,13 +39,13 @@ cd prueba-tecnica-backend
 **2. Start the Customer Service (Terminal 1):**
 ```bash
 cd customer-service
-../mvnw spring-boot:run
+../mvn spring-boot:run
 ```
 
 **3. Start the Order Service (Terminal 2):**
 ```bash
 cd order-service
-../mvnw spring-boot:run
+../mvn spring-boot:run
 ```
 
 ### Database Access
